@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <!-- Background -->
+  <rect width="800" height="1000" fill="#0d0d0d"/>
+  
+  <!-- Ambient glow -->
+  <ellipse cx="200" cy="300" rx="300" ry="200" fill="url(#glow1)"/>
+  <ellipse cx="600" cy="700" rx="250" ry="180" fill="url(#glow2)"/>
+  
+  <!-- Floor -->
+  <rect x="0" y="700" width="800" height="300" fill="#141414"/>
+  <rect x="0" y="700" width="800" height="4" fill="#c9a84c" opacity="0.3"/>
+  
+  <!-- Left wall mirror frame -->
+  <rect x="40" y="100" width="280" height="500" rx="8" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="52" y="112" width="256" height="476" rx="4" fill="#0d0d0d"/>
+  <!-- Mirror reflection hint -->
+  <line x1="60" y1="150" x2="280" y2="150" stroke="#c9a84c" stroke-width="1" opacity="0.1"/>
+  <line x1="60" y1="200" x2="280" y2="200" stroke="#c9a84c" stroke-width="1" opacity="0.1"/>
+  <line x1="60" y1="250" x2="280" y2="250" stroke="#c9a84c" stroke-width="1" opacity="0.1"/>
+  
+  <!-- Vintage barber chair 1 -->
+  <g transform="translate(180, 580)">
+    <!-- Base -->
+    <ellipse cx="0" cy="0" rx="60" ry="15" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="2"/>
+    <circle cx="0" cy="0" r="45" fill="#0d0d0d"/>
+    <!-- Hydraulic -->
+    <rect x="-8" y="-120" width="16" height="120" fill="#333" stroke="#444" stroke-width="1"/>
+    <rect x="-12" y="-130" width="24" height="10" rx="2" fill="#c9a84c" opacity="0.8"/>
+    <!-- Seat -->
+    <path d="M-50 0 Q-50 -60 0 -80 Q50 -60 50 0" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="2"/>
+    <path d="M-45 0 Q-45 -50 0 -65 Q45 -50 45 0" fill="#0d0d0d" opacity="0.6"/>
+    <!-- Backrest -->
+    <path d="M-45 -80 Q-45 -160 0 -190 Q45 -160 45 -80" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="2"/>
+    <path d="M-40 -80 Q-40 -140 0 -165 Q40 -140 40 -80" fill="#0d0d0d" opacity="0.5"/>
+    <!-- Armrests -->
+    <path d="M-55 -20 Q-75 -10 -75 20" stroke="#c9a84c" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M55 -20 Q75 -10 75 20" stroke="#c9a84c" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <!-- Tufting buttons -->
+    <circle cx="-20" cy="-120" r="3" fill="#c9a84c" opacity="0.6"/>
+    <circle cx="20" cy="-120" r="3" fill="#c9a84c" opacity="0.6"/>
+    <circle cx="-20" cy="-80" r="3" fill="#c9a84c" opacity="0.6"/>
+    <circle cx="20" cy="-80" r="3" fill="#c9a84c" opacity="0.6"/>
+  </g>
+  
+  <!-- Vintage barber chair 2 -->
+  <g transform="translate(450, 600)" opacity="0.9">
+    <ellipse cx="0" cy="0" rx="55" ry="14" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="2"/>
+    <circle cx="0" cy="0" r="40" fill="#0d0d0d"/>
+    <rect x="-7" y="-110" width="14" height="110" fill="#333" stroke="#444" stroke-width="1"/>
+    <rect x="-11" y="-120" width="22" height="10" rx="2" fill="#c9a84c" opacity="0.8"/>
+    <path d="M-45 0 Q-45 -55 0 -75 Q45 -55 45 0" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="2"/>
+    <path d="M-40 0 Q-40 -45 0 -60 Q40 -45 40 0" fill="#0d0d0d" opacity="0.6"/>
+    <path d="M-40 -75 Q-40 -145 0 -170 Q40 -145 40 -75" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="2"/>
+    <path d="M-35 -75 Q-35 -125 0 -145 Q35 -125 35 -75" fill="#0d0d0d" opacity="0.5"/>
+    <path d="M-50 -15 Q-68 -5 -68 25" stroke="#c9a84c" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M50 -15 Q68 -5 68 25" stroke="#c9a84c" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Barber pole -->
+  <g transform="translate(680, 200)">
+    <rect x="-15" y="0" width="30" height="400" rx="15" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="2"/>
+    <rect x="-12" y="10" width="24" height="380" rx="12">
+      <animate attributeName="y" values="10;-380;10" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="height" values="380;380;380" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="fill" values="#c9a84c;#fff;#c9a84c" dur="8s" repeatCount="indefinite" calcMode="discrete"/>
+    </rect>
+    <!-- Stripe pattern -->
+    <g fill="#fff">
+      <rect x="-12" y="10" width="24" height="40"/>
+      <rect x="-12" y="90" width="24" height="40"/>
+      <rect x="-12" y="170" width="24" height="40"/>
+      <rect x="-12" y="250" width="24" height="40"/>
+      <rect x="-12" y="330" width="24" height="40"/>
+    </g>
+    <circle cx="0" cy="-20" r="20" fill="#1a1a1a" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="0" cy="420" r="20" fill="#1a1a1a" stroke="#c9a84c" stroke-width="3"/>
+  </g>
+  
+  <!-- Wall sconces -->
+  <g transform="translate(80, 200)">
+    <rect x="-20" y="-10" width="40" height="80" rx="4" fill="#1a1a1a" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+    <ellipse cx="0" cy="30" rx="15" ry="20" fill="#fff" opacity="0.15" filter="url(#glow)"/>
+  </g>
+  <g transform="translate(80, 500)">
+    <rect x="-20" y="-10" width="40" height="80" rx="4" fill="#1a1a1a" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+    <ellipse cx="0" cy="30" rx="15" ry="20" fill="#fff" opacity="0.15" filter="url(#glow)"/>
+  </g>
+  
+  <!-- Shelves with products -->
+  <g transform="translate(400, 150)">
+    <rect x="-100" y="0" width="200" height="12" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+    <g fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1">
+      <rect x="-90" y="-60" width="30" height="55" rx="2"/>
+      <rect x="-50" y="-70" width="25" height="65" rx="2"/>
+      <rect x="-15" y="-55" width="35" height="50" rx="2"/>
+      <rect x="30" y="-65" width="28" height="60" rx="2"/>
+      <rect x="70" y="-50" width="30" height="45" rx="2"/>
+    </g>
+    <!-- Gold accents on bottles -->
+    <rect x="-85" y="-65" width="20" height="4" fill="#c9a84c" opacity="0.6" rx="1"/>
+    <rect x="-45" y "-75" width="15" height="4" fill="#c9a84c" opacity="0.6" rx="1"/>
+    <rect x="-10" y="-60" width="25" height="4" fill="#c9a84c" opacity="0.6" rx="1"/>
+    <rect x="35" y="-70" width="18" height="4" fill="#c9a84c" opacity="0.6" rx="1"/>
+    <rect x="75" y="-55" width="20" height="4" fill="#c9a84c" opacity="0.6" rx="1"/>
+  </g>
+  
+  <!-- Clock on wall -->
+  <g transform="translate(650, 150)">
+    <circle cx="0" cy="0" r="50" fill="#1a1a1a" stroke="#c9a84c" stroke-width="2"/>
+    <circle cx="0" cy="0" r="45" fill="#0d0d0d"/>
+    <!-- Hour marks -->
+    <g stroke="#c9a84c" stroke-width="2">
+      <line x1="0" y1="-40" x2="0" y2="-35"/>
+      <line x1="0" y1="40" x2="0" y2="35"/>
+      <line x1="-40" y1="0" x2="-35" y2="0"/>
+      <line x1="40" y1="0" x2="35" y2="0"/>
+    </g>
+    <!-- Hands -->
+    <line x1="0" y1="0" x2="0" y2="-25" stroke="#c9a84c" stroke-width="3" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="20" y2="0" stroke="#a8a094" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="5" fill="#c9a84c"/>
+  </g>
+  
+  <!-- Definitions -->
+  <defs>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c9a84c" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#c9a84c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c9a84c" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#c9a84c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+</svg>
