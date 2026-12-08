@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <title>Datenschutz — Barbershop Kempten</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230d0d0d' stroke='%23c9a84c' stroke-width='4'/%3E%3Cpath d='M30 50 L70 50' stroke='%23c9a84c' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M50 30 L50 70' stroke='%23c9a84c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Barbershop Kempten — Startseite">
+        BARBER<span>SHOP</span>
+      </a>
+      <nav class="nav__menu" id="navMenu" role="navigation" aria-label="Hauptnavigation">
+        <a href="index.html#services" class="nav__link">Leistungen</a>
+        <a href="index.html#about" class="nav__link">Über uns</a>
+        <a href="index.html#gallery" class="nav__link">Galerie</a>
+        <a href="index.html#testimonials" class="nav__link">Bewertungen</a>
+        <a href="index.html#contact" class="nav__link">Kontakt</a>
+        <div class="nav__cta">
+          <a href="tel:[TELEFON]" class="btn btn--primary btn--sm">Anrufen</a>
+          <a href="https://wa.me/[TELEFON]" class="btn btn--secondary btn--sm" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </nav>
+      <div class="nav__cta" style="display:flex;gap:var(--space-3);">
+        <a href="index.html#contact" class="btn btn--primary">Termin buchen</a>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Menü öffnen">
+        <span class="nav__toggle-line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section--hero" style="min-height:60vh;padding:var(--space-16) 0;">
+      <div class="container">
+        <div class="reveal" style="max-width:800px;margin:0 auto;text-align:center;">
+          <span class="section-header__tag" style="margin-bottom:var(--space-4);">Rechtliches</span>
+          <h1 style="margin-bottom:var(--space-6);">Datenschutzerklärung</h1>
+          <p class="lead" style="margin-bottom:var(--space-10);">Stand: <span id="currentYear"></span> — Gemäß DSGVO & BDSG</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--bg-elev);">
+      <div class="container">
+        <div style="max-width:900px;margin:0 auto;">
+          <article class="reveal">
+            <h2 style="margin-bottom:var(--space-4);font-size:var(--fs-xl);">1. Verantwortlicher</h2>
+            <p style="color:var(--text-m);line-height:1.8;margin-bottom:var(--space-6);">
+              Barbershop Kempten<br>
+              Inhaber: Oleg Kowalski<br>
+              [ADRESSE], 87435 Kempten (Allgäu)<br>
+              Telefon: [TELEFON]<br>
+              E-Mail: [EMAIL]
+            </p>
+          </article>
+
+          <article class="reveal reveal-delay-1">
+            <h2 style="margin-bottom:var(--space-4);font-size:var(--fs-xl);">2. Erhebung und Speicherung personenbezogener Daten</h2>
+            <h3 style="margin:var(--space-4) 0 var(--space-2);font-size:var(--fs-lg);color:var(--gold);">a) Beim Besuch der Website</h3>
+            <p style="color:var(--text-m);line-height:1.8;margin-bottom:var(--space-4);">
+              Beim Aufrufen unserer Website werden durch den Browser automatisch Informationen an den Server gesendet (Logfiles): IP-Adresse, Datum/Uhrzeit, Zeitzone, Inhalt der Anforderung, Zugriffsstatus, Datenmenge, Website, von der die Anforderung kommt, Browser, Betriebssystem, Sprache, Version.
+            </p>
+            <p style="color:var(--text-m);line-height:1.8;margin-bottom:var(--space-4);">
+              Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an stabiler, sicherer Darstellung).
+            </p>
+
+            <h3 style="margin:var(--space-4) 0 var(--space-2);font-size:var(--fs-lg);color:var(--gold);">b) Bei Terminbuchung / Kontaktformular</h3>
+            <p style="color:var(--text-m);line-height:1.8;margin-bottom:var(--space-4);">
+              Wir erheben: Name, Telefon, E-Mail (optional), gewünschte Leistung, Wunschdatum/-zeit, Notizen.
+            </p>
+            <p style="color:var(--text-m);line-height:1.8;margin-bottom:var(--space-4);">
+              Zweck: Terminvereinbarung, Rückfragen, Service-Erbringung.<br>
+              Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Vertragsanbahnung/Erfüllung).
+            </p>
+
+            <h3 style="margin:var(--space-4) 0 var(--space-2);font-size:var(--fs-lg);color:var(--gold);">c) Bei direkter Kontaktaufnahme (Telefon, E-Mail, WhatsApp)</h3>
+            <p style="color:var(--text-m);line-height:1.8;margin-bottom:var(--space-4);">
+              Die von Ihnen mitgeteilten Daten werden zur Bearbeitung der Anfrage gespeichert. Rechtsgrundlage: Art. 6 Abs. 1 lit. b/f DSGVO.
+            </p>
+          </article>
+
+          <article class="reveal reveal-delay-2">
+            <h2 style="margin-bottom:var(--space-4);font-size:var(--fs-xl);">3. Weitergabe von Daten</h2>
+            <p style="color:var(--text-m);line-height:1.8;margin-bottom:var(--space-4);">
+              Eine Weitergabe an Dritte erfolgt nur, wenn:
+            </p>
+            <ul style="color:var(--text-m);line-height:1.8;margin-left:var(--space-6);margin-bottom:var(--space-4);list-style:disc;">
+              <li>Sie ausdrücklich eingewilligt haben (Art. 6 Abs. 1 lit. a DSGVO),</li>
+              <li>es gesetzlich vorgeschrieben ist (Art. 6 Abs. 1 lit. c DSGVO),</li>
+              <li>es zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich ist (Art. 6 Abs. 1 lit. f DSGVO),</li>
+              <li>es für die Abwicklung von Vertragsverhältnissen mit Ihnen erforderlich ist (Art. 6 Abs. 1 lit. b DSGVO).</li>
+            </ul>
+            <p style="color:var(--text-m);line-height:1.8;">
+              Externe Dienstleister (Hosting, Formular-Endpoint, WhatsApp Business) erhalten Daten nur im Rahmen einer Auftragsverarbeitung (Art. 28 DSGVO).
+            </p>
+          </article>
+
+          <article class="reveal reveal-delay-3">
+            <h2 style="margin-bottom:var(--space-4);font-size:var(--fs-xl);">4. Cookies & Tracking</h2>
+            <p style="color:var(--text-m);line-height:1.8;margin-bottom:var(--space-4);">
+              Diese Website verwendet <strong style="color:var(--text);">keine Marketing-Cookies, keine Analyse-Tools (kein Google Analytics, kein Matomo, kein Facebook Pixel)</strong> und keine Drittanbieter-Tracker.
+            </p>
+            <p style="color:var(--text-m);line-height:1.8;margin-bottom:var(--space-4);">
+              Lediglich technisch notwendige Session-Cookies können gesetzt werden (z. B. für Formular-Schutz), die beim Schließen des Browsers gelöscht werden.
+            </p>
+            <p style="color:var(--text-m);line-height:1.8;">
+              Google Fonts werden lokal eingebunden (keine Verbindung zu Google-Servern beim Seitenaufruf).
+            </p>
+          </article>
+
+          <article class="reveal reveal-delay-4">
+            <h2 style="margin-bottom:var(--space-4);font-size:var(--fs-xl);">5. Speicherdauer & Löschung</h2>
+            <p style="color:var(--text-m);line-height:1.8;margin-bottom:var(--space-4);">
+              Personenbezogene Daten werden gelöscht, sobald der Zweck der Verarbeitung entfällt und keine gesetzlichen Aufbewahrungspflichten (z. B. § 257 HGB, § 147 AO — 6/10 Jahre) entgegenstehen.
+            </p>
+            <p style="color:var(--text-m);line-height:1.8;">
+              Anfragedaten aus dem Kontaktformular: Löschung nach abschließender Bearbeitung (i. d. R. 30 Tage), sofern kein Vertrag zustande kommt.
+            </p>
+          </article>
+
+          <article class="reveal reveal-delay-5">
+            <h2 style="margin-bottom:var(--space-4);font-size:var(--fs-xl);">6. Ihre Rechte (Betroffenenrechte)</h2>
+            <p style="color:var(--text-m);line-height:1.8;margin-bottom:var(--space-4);">
+              Ihnen stehen folgende Rechte zu:
+            </p>
+            <ul style="color:var(--text-m);line-height:1.8;margin-left:var(--space-6);margin-bottom:var(--space-4);list-style:disc;">
+              <li><strong>Auskunft</strong> (Art. 15 DSGVO)</li>
+              <li><strong>Berichtigung</strong> (Art. 16 DSGVO)</li>
+              <li><strong>Löschung</strong> (Art. 17 DSGVO)</li>
+              <li><strong>Einschränkung der Verarbeitung</strong> (Art. 18 DSGVO)</li>
+              <li><strong>Datenübertragbarkeit</strong> (Art. 20 DSGVO)</li>
+              <li><strong>Widerspruch gegen Verarbeitung</strong> (Art. 21 DSGVO)</li>
+              <li><strong>Beschwerde bei Aufsichtsbehörde</strong> (Art. 77 DSGVO) — z. B. Bayerisches Landesamt für Datenschutzaufsicht</li>
+            </ul>
+            <p style="color:var(--text-m);line-height:1.8;">
+              Zur Ausübung Ihrer Rechte kontaktieren Sie uns unter den oben genannten Kontaktdaten.
+            </p>
+          </article>
+
+          <article class="reveal reveal-delay-6">
+            <h2 style="margin-bottom:var(--space-4);font-size:var(--fs-xl);">7. Widerspruchsrecht bei Direktwerbung</h2>
+            <p style="color:var(--text-m);line-height:1.8;">
+              Sofern wir Daten für Direktwerbung nutzen, können Sie jederzeit ohne Angabe von Gründen widersprechen. Der Widerspruch ist formlos an die oben genannten Kontaktdaten zu richten.
+            </p>
+          </article>
+
+          <article class="reveal reveal-delay-7">
+            <h2 style="margin-bottom:var(--space-4);font-size:var(--fs-xl);">8. Sicherheit</h2>
+            <p style="color:var(--text-m);line-height:1.8;">
+              Wir setzen technische und organisatorische Maßnahmen (TOMs) ein, um Ihre Daten gegen zufällige oder vorsätzliche Manipulation, Verlust, Zerstörung oder unbefugten Zugriff zu schützen (TLS-Verschlüsselung, Zugriffsbeschränkungen, regelmäßige Updates).
+            </p>
+          </article>
+
+          <article class="reveal reveal-delay-8">
+            <h2 style="margin-bottom:var(--space-4);font-size:var(--fs-xl);">9. Änderungen dieser Datenschutzerklärung</h2>
+            <p style="color:var(--text-m);line-height:1.8;">
+              Wir behalten uns vor, diese Erklärung anzupassen, soweit dies wegen geänderter Rechtslage oder geänderter Verarbeitungsprozesse erforderlich wird. Die jeweils aktuelle Version finden Sie auf dieser Seite.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2025 Barbershop Kempten. Alle Rechte vorbehalten.</p>
+        <nav class="footer__legal" aria-label="Rechtliches">
+          <a href="index.html" class="footer__legal-link">Zurück zur Startseite</a>
+          <a href="impressum.html" class="footer__legal-link">Impressum</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
