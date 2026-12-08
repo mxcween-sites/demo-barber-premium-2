@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" fill="none">
+  <!-- Background -->
+  <rect width="1000" height="750" fill="#0d0d0d"/>
+  
+  <!-- Ambient lighting -->
+  <ellipse cx="200" cy="200" rx="350" ry="250" fill="url(#glow1)"/>
+  <ellipse cx="800" cy="550" rx="300" ry="200" fill="url(#glow2)"/>
+  
+  <!-- Floor reflection line -->
+  <line x1="0" y1="600" x2="1000" y2="600" stroke="#c9a84c" stroke-width="1" opacity="0.15"/>
+  
+  <!-- Four barbers in a row -->
+  <g transform="translate(100, 100)">
+    <!-- Barber 1 - Oleg (Owner) -->
+    <g class="barber" transform="translate(0, 0)">
+      <!-- Silhouette -->
+      <ellipse cx="150" cy="520" rx="80" ry="15" fill="#1a1a1a" opacity="0.5"/>
+      <!-- Body -->
+      <path d="M150 520 Q150 380 100 300 Q50 220 150 180 Q250 220 200 300 Q150 380 150 520" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+      <!-- Jacket lapels -->
+      <path d="M150 220 Q120 280 100 320 Q150 280 150 220" fill="#0d0d0d" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+      <path d="M150 220 Q180 280 200 320 Q150 280 150 220" fill="#0d0d0d" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+      <!-- Gold buttons -->
+      <circle cx="130" cy="280" r="4" fill="#c9a84c"/>
+      <circle cx="130" cy="320" r="4" fill="#c9a84c"/>
+      <circle cx="130" cy="360" r="4" fill="#c9a84c"/>
+      <!-- Head -->
+      <ellipse cx="150" cy="140" rx="50" ry="60" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+      <!-- Hair -->
+      <path d="M100 110 Q150 80 200 110 Q180 130 150 120 Q120 130 100 110" fill="#0d0d0d"/>
+      <!-- Beard -->
+      <path d="M120 180 Q150 210 180 180 Q165 195 150 200 Q135 195 120 180" fill="#0d0d0d" opacity="0.8"/>
+      <!-- Glasses -->
+      <rect x="115" y="125" width="30" height="18" rx="3" fill="none" stroke="#c9a84c" stroke-width="2"/>
+      <rect x="155" y="125" width="30" height="18" rx="3" fill="none" stroke="#c9a84c" stroke-width="2"/>
+      <line x1="145" y1="134" x2="155" y2="134" stroke="#c9a84c" stroke-width="2"/>
+      <!-- Arms crossed -->
+      <path d="M100 300 Q80 350 100 400" stroke="#1a1a1a" stroke-width="25" stroke-linecap="round" fill="none"/>
+      <path d="M200 300 Q220 350 200 400" stroke="#1a1a1a" stroke-width="25" stroke-linecap="round" fill="none"/>
+      <!-- Scissors in hand -->
+      <g transform="translate(70, 400) rotate(-30)">
+        <path d="M0 0 L20 20 M20 0 L0 20" stroke="#c9a84c" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="5" cy="5" r="4" fill="#c9a84c" opacity="0.3"/>
+        <circle cx="15" cy="15" r="4" fill="#c9a84c" opacity="0.3"/>
+      </g>
+      <!-- Name label -->
+      <text x="150" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#c9a84c" font-weight="bold">OLEG</text>
+      <text x="150" y="585" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" fill="#a8a094" letter-spacing="2">INHABER & MEISTERBARBIER</text>
+    </g>
+  </g>
+  
+  <g transform="translate(300, 100)">
+    <!-- Barber 2 -->
+    <g class="barber" transform="translate(0, 0)">
+      <ellipse cx="150" cy="520" rx="80" ry="15" fill="#1a1a1a" opacity="0.5"/>
+      <path d="M150 520 Q150 380 100 300 Q50 220 150 180 Q250 220 200 300 Q150 380 150 520" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+      <path d="M150 220 Q120 280 100 320 Q150 280 150 220" fill="#0d0d0d" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+      <path d="M150 220 Q180 280 200 320 Q150 280 150 220" fill="#0d0d0d" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+      <circle cx="130" cy="280" r="4" fill="#c9a84c"/>
+      <circle cx="130" cy="320" r="4" fill="#c9a84c"/>
+      <circle cx="130" cy="360" r="4" fill="#c9a84c"/>
+      <ellipse cx="150" cy="140" rx="50" ry="60" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+      <path d="M100 110 Q150 80 200 110 Q180 130 150 120 Q120 130 100 110" fill="#0d0d0d"/>
+      <path d="M120 180 Q150 210 180 180 Q165 195 150 200 Q135 195 120 180" fill="#0d0d0d" opacity="0.6"/>
+      <path d="M100 300 Q80 350 100 400" stroke="#1a1a1a" stroke-width="25" stroke-linecap="round" fill="none"/>
+      <path d="M200 300 Q220 350 200 400" stroke="#1a1a1a" stroke-width="25" stroke-linecap="round" fill="none"/>
+      <g transform="translate(220, 380) rotate(20)">
+        <path d="M0 0 L20 20 M20 0 L0 20" stroke="#c9a84c" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="5" cy="5" r="4" fill="#c9a84c" opacity="0.3"/>
+        <circle cx="15" cy="15" r="4" fill="#c9a84c" opacity="0.3"/>
+      </g>
+      <text x="150" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#c9a84c" font-weight="bold">MARCO</text>
+      <text x="150" y="585" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" fill="#a8a094" letter-spacing="2">SENIOR BARBIER</text>
+    </g>
+  </g>
+  
+  <g transform="translate(500, 100)">
+    <!-- Barber 3 -->
+    <g class="barber" transform="translate(0, 0)">
+      <ellipse cx="150" cy="520" rx="80" ry="15" fill="#1a1a1a" opacity="0.5"/>
+      <path d="M150 520 Q150 380 100 300 Q50 220 150 180 Q250 220 200 300 Q150 380 150 520" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+      <path d="M150 220 Q120 280 100 320 Q150 280 150 220" fill="#0d0d0d" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+      <path d="M150 220 Q180 280 200 320 Q150 280 150 220" fill="#0d0d0d" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+      <circle cx="130" cy="280" r="4" fill="#c9a84c"/>
+      <circle cx="130" cy="320" r="4" fill="#c9a84c"/>
+      <circle cx="130" cy="360" r="4" fill="#c9a84c"/>
+      <ellipse cx="150" cy="140" rx="50" ry="60" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+      <path d="M100 110 Q150 80 200 110 Q180 130 150 120 Q120 130 100 110" fill="#0d0d0d"/>
+      <path d="M120 180 Q150 210 180 180 Q165 195 150 200 Q135 195 120 180" fill="#0d0d0d" opacity="0.6"/>
+      <path d="M100 300 Q80 350 100 400" stroke="#1a1a1a" stroke-width="25" stroke-linecap="round" fill="none"/>
+      <path d="M200 300 Q220 350 200 400" stroke="#1a1a1a" stroke-width="25" stroke-linecap="round" fill="none"/>
+      <g transform="translate(60, 410) rotate(-15)">
+        <rect x="-5" y="-30" width="10" height="60" rx="2" fill="#c9a84c" opacity="0.8"/>
+        <rect x="-15" y="-10" width="40" height="10" rx="2" fill="#c9a84c" opacity="0.8"/>
+      </g>
+      <text x="150" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#c9a84c" font-weight="bold">STEFAN</text>
+      <text x="150" y="585" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" fill="#a8a094" letter-spacing="2">BARBIER & STYLIST</text>
+    </g>
+  </g>
+  
+  <g transform="translate(700, 100)">
+    <!-- Barber 4 -->
+    <g class="barber" transform="translate(0, 0)">
+      <ellipse cx="150" cy="520" rx="80" ry="15" fill="#1a1a1a" opacity="0.5"/>
+      <path d="M150 520 Q150 380 100 300 Q50 220 150 180 Q250 220 200 300 Q150 380 150 520" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+      <path d="M150 220 Q120 280 100 320 Q150 280 150 220" fill="#0d0d0d" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+      <path d="M150 220 Q180 280 200 320 Q150 280 150 220" fill="#0d0d0d" stroke="#c9a84c" stroke-width="1" opacity="0.5"/>
+      <circle cx="130" cy="280" r="4" fill="#c9a84c"/>
+      <circle cx="130" cy="320" r="4" fill="#c9a84c"/>
+      <circle cx="130" cy="360" r="4" fill="#c9a84c"/>
+      <ellipse cx="150" cy="140" rx="50" ry="60" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+      <path d="M100 110 Q150 80 200 110 Q180 130 150 120 Q120 130 100 110" fill="#0d0d0d"/>
+      <path d="M120 180 Q150 210 180 180 Q165 195 150 200 Q135 195 120 180" fill="#0d0d0d" opacity="0.6"/>
+      <path d="M100 300 Q80 350 100 400" stroke="#1a1a1a" stroke-width="25" stroke-linecap="round" fill="none"/>
+      <path d="M200 300 Q220 350 200 400" stroke="#1a1a1a" stroke-width="25" stroke-linecap="round" fill="none"/>
+      <g transform="translate(220, 390) rotate(25)">
+        <path d="M0 0 L20 20 M20 0 L0 20" stroke="#c9a84c" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="5" cy="5" r="4" fill="#c9a84c" opacity="0.3"/>
+        <circle cx="15" cy="15" r="4" fill="#c9a84c" opacity="0.3"/>
+      </g>
+      <text x="150" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#c9a84c" font-weight="bold">LUKAS</text>
+      <text x="150" y="585" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="12" fill="#a8a094" letter-spacing="2">BARBIER</text>
+    </g>
+  </g>
+  
+  <!-- Vintage mirror frame behind them -->
+  <rect x="50" y="50" width="900" height="450" rx="12" fill="none" stroke="#c9a84c" stroke-width="3" opacity="0.3"/>
+  <rect x="60" y="60" width="880" height="430" rx="8" fill="none" stroke="#2a2a2a" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Mirror reflections (subtle) -->
+  <g opacity="0.05">
+    <rect x="70" y="80" width="200" height="300" rx="4" fill="#c9a84c"/>
+    <rect x="290" y="80" width="200" height="300" rx="4" fill="#c9a84c"/>
+    <rect x="510" y="80" width="200" height="300" rx="4" fill="#c9a84c"/>
+    <rect x="730" y="80" width="200" height="300" rx="4" fill="#c9a84c"/>
+  </g>
+  
+  <!-- Definitions -->
+  <defs>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c9a84c" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#c9a84c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c9a84c" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#c9a84c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
