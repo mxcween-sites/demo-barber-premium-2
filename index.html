@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium Barbershop in Kempten — Klassische Herrenhaarschnitte, Bartpflege & Hot-Towel-Shaves. Meisterhandwerk seit 2015. Jetzt Termin buchen.">
+  <meta name="theme-color" content="#0d0d0d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Barbershop Kempten — Premium Herrenfriseur">
+  <meta property="og:description" content="Klassische Haarschnitte, Bartpflege & Hot-Towel-Shaves in Kempten. Meisterhandwerk, entspannte Atmosphäre, faire Preise.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <title>Barbershop Kempten — Premium Herrenfriseur & Bartpflege</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230d0d0d' stroke='%23c9a84c' stroke-width='4'/%3E%3Cpath d='M30 50 L70 50' stroke='%23c9a84c' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M50 30 L50 70' stroke='%23c9a84c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Ccircle cx='90' cy='90' r='86' fill='%230d0d0d' stroke='%23c9a84c' stroke-width='8'/%3E%3Cpath d='M54 90 L126 90' stroke='%23c9a84c' stroke-width='8' stroke-linecap='round'/%3E%3Cpath d='M90 54 L90 126' stroke='%23c9a84c' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader" aria-label="Laden..."></div>
+  </div>
+
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" aria-label="Barbershop Kempten — Startseite">
+        BARBER<span>SHOP</span>
+      </a>
+      <nav class="nav__menu" id="navMenu" role="navigation" aria-label="Hauptnavigation">
+        <a href="#services" class="nav__link">Leistungen</a>
+        <a href="#about" class="nav__link">Über uns</a>
+        <a href="#gallery" class="nav__link">Galerie</a>
+        <a href="#testimonials" class="nav__link">Bewertungen</a>
+        <a href="#contact" class="nav__link">Kontakt</a>
+        <div class="nav__cta">
+          <a href="tel:[TELEFON]" class="btn btn--primary btn--sm">Anrufen</a>
+          <a href="https://wa.me/[TELEFON]" class="btn btn--secondary btn--sm" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </nav>
+      <div class="nav__cta" style="display:flex;gap:var(--space-3);">
+        <a href="tel:[TELEFON]" class="btn btn--primary">Termin buchen</a>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Menü öffnen">
+        <span class="nav__toggle-line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section--hero" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <div class="hero__inner">
+          <div class="hero__text reveal">
+            <span class="hero__badge">Kempten • Allgäu</span>
+            <h1 id="hero-title" class="hero__title">
+              <span class="hero__title-line"><span>Meisterhaftes</span></span>
+              <span class="hero__title-line"><span class="hero__title-accent">Handwerk</span></span>
+              <span class="hero__title-line"><span>für den modernen Mann</span></span>
+            </h1>
+            <p class="hero__description">Seit 2015 stehen wir in Kempten für präzise Haarschnitte, perfekte Bartpflege und echte Hot-Towel-Shaves. Keine Kompromisse — nur Handwerk auf höchstem Niveau.</p>
+            <div class="hero__actions">
+              <a href="#contact" class="btn btn--primary btn--lg">Jetzt Termin sichern</a>
+              <a href="tel:[TELEFON]" class="btn btn--secondary btn--lg">📞 [TELEFON]</a>
+            </div>
+            <div class="hero__stats">
+              <div class="hero__stat">
+                <span class="hero__stat-value">8+</span>
+                <span class="hero__stat-label">Jahre Erfahrung</span>
+              </div>
+              <div class="hero__stat">
+                <span class="hero__stat-value">5.000+</span>
+                <span class="hero__stat-label">Zufriedene Kunden</span>
+              </div>
+              <div class="hero__stat">
+                <span class="hero__stat-value">4</span>
+                <span class="hero__stat-label">Meisterbarbiere</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero__visual reveal reveal--right">
+            <div class="hero__image-wrapper">
+              <img class="hero__image" src="assets/hero-barbershop.jpg" alt="Barbershop Kempten — Moderner Innenraum mit Vintage-Stühlen und warmen Licht" loading="eager" fetchpriority="high">
+              <div class="hero__glow" aria-hidden="true"></div>
+              <div class="hero__decoration hero__decoration--1" aria-hidden="true"></div>
+              <div class="hero__decoration hero__decoration--2" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services section" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-header__tag">Unsere Leistungen</span>
+          <h2 id="services-title" class="section-header__title">Handwerk, das sitzt</h2>
+          <p class="section-header__description">Vom klassischen Haarschnitt bis zum kompletten Grooming-Paket — jede Leistung wird mit Präzision und Leidenschaft ausgeführt.</p>
+        </header>
+        <div class="grid grid--3" id="servicesGrid">
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="service-card__title">Classic Cut</h3>
+            <p class="service-card__description">Präziser Haarschnitt mit Schere und Maschine, abgestimmt auf Gesichtsform und Haarstruktur. Inkl. Waschen & Styling.</p>
+            <div class="service-card__meta">
+              <span class="service-card__duration">🕐 30–45 Min</span>
+              <span class="service-card__price">[PREIS] €</span>
+            </div>
+          </article>
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15h.01"/><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><path d="M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-2"/><path d="M12 11V7"/></svg>
+            </div>
+            <h3 class="service-card__title">Beard Trim & Shape</h3>
+            <p class="service-card__description">Bart in Form bringen, Konturen rasieren, Pflege mit Bartöl & Balsam. Für jeden Barttyp — vom 3-Tage-Bart bis zum Vollbart.</p>
+            <div class="service-card__meta">
+              <span class="service-card__duration">🕐 20–30 Min</span>
+              <span class="service-card__price">[PREIS] €</span>
+            </div>
+          </article>
+          <article class="service-card reveal reveal-delay-3">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 21H7"/><path d="M17 3H7"/><path d="M7 7h10"/><path d="M7 17h10"/></svg>
+            </div>
+            <h3 class="service-card__title">Hot Towel Shave</h3>
+            <p class="service-card__description">Traditionelle Nassrasur mit heißen Tüchern, Pinsel-Schaum, Rasiermesser & Aftershave-Balsam. Das ultimative Grooming-Erlebnis.</p>
+            <div class="service-card__meta">
+              <span class="service-card__duration">🕐 45 Min</span>
+              <span class="service-card__price">[PREIS] €</span>
+            </div>
+          </article>
+          <article class="service-card reveal reveal-delay-4">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3 class="service-card__title">Skin Fade</h3>
+            <p class="service-card__description">Moderner Fade mit nahtlosem Übergang von 0mm zur gewünschten Länge. Präzise Maschinenarbeit für cleanen Look.</p>
+            <div class="service-card__meta">
+              <span class="service-card__duration">🕐 35–45 Min</span>
+              <span class="service-card__price">[PREIS] €</span>
+            </div>
+          </article>
+          <article class="service-card reveal reveal-delay-5">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="service-card__title">Cut & Beard Combo</h3>
+            <p class="service-card__description">Das Komplettpaket: Haarschnitt + Bartpflege in einem Termin. Perfekt abgestimmt, zeitsparend, bester Wert.</p>
+            <div class="service-card__meta">
+              <span class="service-card__duration">🕐 50–60 Min</span>
+              <span class="service-card__price">[PREIS] €</span>
+            </div>
+          </article>
+          <article class="service-card reveal reveal-delay-6">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 21H7"/><path d="M17 3H7"/><path d="M7 7h10"/><path d="M7 17h10"/></svg>
+            </div>
+            <h3 class="service-card__title">Kopfrasur</h3>
+            <p class="service-card__description">Glatt rasierter Kopf mit heißem Tuch, Rasiermesser & beruhigendem Aftershave. Für den cleanen Look ohne Kompromisse.</p>
+            <div class="service-card__meta">
+              <span class="service-card__duration">🕐 30 Min</span>
+              <span class="service-card__price">[PREIS] €</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__content">
+            <header class="section-header reveal" style="text-align:left;max-width:none;margin:0 0 var(--space-8)">
+              <span class="section-header__tag">Über uns</span>
+              <h2 id="about-title" class="section-header__title">Mehr als nur Haare schneiden</h2>
+              <p class="section-header__description" style="margin:0">Seit 2015 ist unser Barbershop in Kempten die Adresse für Männer, die Wert auf Stil, Handwerk und Atmosphäre legen.</p>
+            </header>
+            <p class="about__text reveal reveal-delay-1">Gegründet von Meisterbarbier Oleg Kowalski, verbinden wir traditionelle Barbierkunst mit modernen Techniken. Jeder Stuhl wird von einem ausgebildeten Barbier besetzt — keine Lehrlinge, keine Kompromisse.</p>
+            <p class="about__text reveal reveal-delay-2">Wir nehmen uns Zeit. Kein Fließband, keine Hektik. Jeder Termin beginnt mit einer ehrlichen Beratung: Was passt zu deiner Gesichtsform? Welcher Stil unterstreicht deinen Charakter? Dann erst greifen wir zur Schere.</p>
+            <div class="about__features">
+              <div class="about__feature reveal reveal-delay-3">
+                <div class="about__feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                <p class="about__feature-text">Nur ausgebildete Meisterbarbiere</p>
+              </div>
+              <div class="about__feature reveal reveal-delay-4">
+                <div class="about__feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <p class="about__feature-text">Premium-Produkte (Reuzel, American Crew)</p>
+              </div>
+              <div class="about__feature reveal reveal-delay-5">
+                <div class="about__feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                <p class="about__feature-text">Terminliche Planung — keine Wartezeiten</p>
+              </div>
+              <div class="about__feature reveal reveal-delay-6">
+                <div class="about__feature-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                <p class="about__feature-text">Zentrale Lage in Kempten, Parkplätze nah</p>
+              </div>
+            </div>
+          </div>
+          <div class="about__visual">
+            <div class="about__image-wrapper reveal reveal--right">
+              <img class="about__image" src="assets/about-team.jpg" alt="Barbershop Kempten Team — Vier Barbiere in Lederwesten vor Vintage-Spiegel" loading="lazy">
+            </div>
+            <div class="about__experience reveal reveal-delay-3">
+              <div class="about__exp-item">
+                <div class="about__exp-number">8+</div>
+                <div class="about__exp-label">Jahre in Kempten</div>
+              </div>
+              <div class="about__exp-item">
+                <div class="about__exp-number">4</div>
+                <div class="about__exp-label">Meisterbarbiere</div>
+              </div>
+              <div class="about__exp-item">
+                <div class="about__exp-number">5000+</div>
+                <div class="about__exp-label">Schnitte pro Jahr</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery section" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-header__tag">Galerie</span>
+          <h2 id="gallery-title" class="section-header__title">Unsere Arbeit spricht für sich</h2>
+          <p class="section-header__description">Ein Blick in den Laden, unsere Schnitte und die Atmosphäre, die Kunden schätzen.</p>
+        </header>
+        <div class="gallery__grid" id="galleryGrid">
+          <div class="gallery__item gallery__item--large">
+            <div class="gallery__placeholder gallery__placeholder--chair" aria-label="VIP Chair Bereich"></div>
+            <div class="gallery__overlay">
+              <div class="gallery__info">
+                <span class="gallery__category">Ambiente</span>
+                <h3 class="gallery__title">VIP Bereich</h3>
+              </div>
+            </div>
+          </div>
+          <div class="gallery__item">
+            <div class="gallery__placeholder gallery__placeholder--pole" aria-label="Classic Cut"></div>
+            <div class="gallery__overlay">
+              <div class="gallery__info">
+                <span class="gallery__category">Haarschnitt</span>
+                <h3 class="gallery__title">Classic Cut</h3>
+              </div>
+            </div>
+          </div>
+          <div class="gallery__item">
+            <div class="gallery__placeholder gallery__placeholder--beard" aria-label="Beard Trim"></div>
+            <div class="gallery__overlay">
+              <div class="gallery__info">
+                <span class="gallery__category">Bartpflege</span>
+                <h3 class="gallery__title">Beard Shape</h3>
+              </div>
+            </div>
+          </div>
+          <div class="gallery__item">
+            <div class="gallery__placeholder gallery__placeholder--fade" aria-label="Skin Fade"></div>
+            <div class="gallery__overlay">
+              <div class="gallery__info">
+                <span class="gallery__category">Modern</span>
+                <h3 class="gallery__title">Skin Fade</h3>
+              </div>
+            </div>
+          </div>
+          <div class="gallery__item">
+            <div class="gallery__placeholder gallery__placeholder--hot" aria-label="Hot Towel Shave"></div>
+            <div class="gallery__overlay">
+              <div class="gallery__info">
+                <span class="gallery__category">Tradition</span>
+                <h3 class="gallery__title">Hot Towel</h3>
+              </div>
+            </div>
+          </div>
+          <div class="gallery__item">
+            <div class="gallery__placeholder gallery__placeholder--scissors" aria-label="Precision Cut"></div>
+            <div class="gallery__overlay">
+              <div class="gallery__info">
+                <span class="gallery__category">Detail</span>
+                <h3 class="gallery__title">Precision</h3>
+              </div>
+            </div>
+          </div>
+          <div class="gallery__item gallery__item--large">
+            <div class="gallery__placeholder gallery__placeholder--chair" aria-label="Shop Interior"></div>
+            <div class="gallery__overlay">
+              <div class="gallery__info">
+                <span class="gallery__category">Ambiente</span>
+                <h3 class="gallery__title">Innenansicht</h3>
+              </div>
+            </div>
+          </div>
+          <div class="gallery__item">
+            <div class="gallery__placeholder gallery__placeholder--pole" aria-label="Barber Pole"></div>
+            <div class="gallery__overlay">
+              <div class="gallery__info">
+                <span class="gallery__category">Detail</span>
+                <h3 class="gallery__title">Barber Pole</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials section" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-header__tag">Kundenstimmen</span>
+          <h2 id="testimonials-title" class="section-header__title">Was unsere Kunden sagen</h2>
+          <p class="section-header__description">Echte Meinungen von Männern, die unser Handwerk schätzen.</p>
+        </header>
+        <div class="testimonials__track" id="testimonialsTrack">
+          <article class="testimonial-card testimonial-card--placeholder reveal reveal-delay-1">
+            <div class="testimonial-card__stars" aria-label="5 von 5 Sternen">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-card__text">[BEWERTUNG] — Platzhalter für echte Kundenbewertung. Ersetzen Sie diesen Text durch authentische Google-Bewertungen.</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">MK</div>
+              <div>
+                <div class="testimonial-card__name">[NAME]</div>
+                <div class="testimonial-card__meta">Kempten • [DATUM]</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card testimonial-card--placeholder reveal reveal-delay-2">
+            <div class="testimonial-card__stars" aria-label="5 von 5 Sternen">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-card__text">[BEWERTUNG] — Platzhalter für echte Kundenbewertung. Ersetzen Sie diesen Text durch authentische Google-Bewertungen.</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">TS</div>
+              <div>
+                <div class="testimonial-card__name">[NAME]</div>
+                <div class="testimonial-card__meta">Allgäu • [DATUM]</div>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial-card testimonial-card--placeholder reveal reveal-delay-3">
+            <div class="testimonial-card__stars" aria-label="5 von 5 Sternen">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-card__text">[BEWERTUNG] — Platzhalter für echte Kundenbewertung. Ersetzen Sie diesen Text durch authentische Google-Bewertungen.</p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">JR</div>
+              <div>
+                <div class="testimonial-card__name">[NAME]</div>
+                <div class="testimonial-card__meta">Kempten • [DATUM]</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-header__tag">Kontakt & Buchung</span>
+          <h2 id="contact-title" class="section-header__title">Bereit für deinen besten Schnitt?</h2>
+          <p class="section-header__description">Buche deinen Termin online oder ruf uns an. Wir freuen uns auf dich.</p>
+        </header>
+        <div class="contact__grid">
+          <div class="contact__info">
+            <div class="contact__card reveal reveal-delay-1">
+              <h3 class="contact__card-title">Besuch uns</h3>
+              <div class="contact__details">
+                <div class="contact__detail">
+                  <div class="contact__detail-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                  <div class="contact__detail-text">
+                    <span class="contact__detail-label">Adresse</span>
+                    <address class="contact__detail-value">[ADRESSE]<br>87435 Kempten (Allgäu)</address>
+                  </div>
+                </div>
+                <div class="contact__detail">
+                  <div class="contact__detail-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                  <div class="contact__detail-text">
+                    <span class="contact__detail-label">Telefon</span>
+                    <a href="tel:[TELEFON]" class="contact__detail-value">[TELEFON]</a>
+                  </div>
+                </div>
+                <div class="contact__detail">
+                  <div class="contact__detail-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                  <div class="contact__detail-text">
+                    <span class="contact__detail-label">Öffnungszeiten</span>
+                    <span class="contact__detail-value">Mo–Fr 9–19 Uhr • Sa 9–16 Uhr</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="contact__card reveal reveal-delay-2">
+              <h3 class="contact__card-title">Öffnungszeiten im Detail</h3>
+              <div class="contact__hours">
+                <div class="contact__hours-list">
+                  <div class="contact__hours-row"><span>Montag – Freitag</span><span>09:00 – 19:00</span></div>
+                  <div class="contact__hours-row"><span>Samstag</span><span>09:00 – 16:00</span></div>
+                  <div class="contact__hours-row contact__hours-row--closed"><span>Sonntag</span><span>Geschlossen</span></div>
+                  <div class="contact__hours-row contact__hours-row--closed"><span>Feiertage</span><span>Geschlossen</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="booking-form-wrapper reveal reveal-delay-3">
+            <form class="booking-form" id="bookingForm" novalidate>
+              <h3 class="booking-form__title">Termin anfragen</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" class="form-label form-label--required">Name</label>
+                  <input type="text" id="name" name="name" class="form-input" placeholder="Max Mustermann" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="phone" class="form-label form-label--required">Telefon</label>
+                  <input type="tel" id="phone" name="phone" class="form-input" placeholder="+49 1XX XXXXXXX" required autocomplete="tel">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email" class="form-label">E-Mail (optional)</label>
+                  <input type="email" id="email" name="email" class="form-input" placeholder="max@beispiel.de" autocomplete="email">
+                </div>
+                <div class="form-group">
+                  <label for="service" class="form-label form-label--required">Leistung</label>
+                  <select id="service" name="service" class="form-select" required>
+                    <option value="">Bitte wählen</option>
+                    <option value="classic-cut">Classic Cut — [PREIS] €</option>
+                    <option value="beard-trim">Beard Trim & Shape — [PREIS] €</option>
+                    <option value="hot-towel">Hot Towel Shave — [PREIS] €</option>
+                    <option value="skin-fade">Skin Fade — [PREIS] €</option>
+                    <option value="combo">Cut & Beard Combo — [PREIS] €</option>
+                    <option value="head-shave">Kopfrasur — [PREIS] €</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date" class="form-label form-label--required">Wunschdatum</label>
+                  <input type="date" id="date" name="date" class="form-input" required>
+                </div>
+                <div class="form-group">
+                  <label for="time" class="form-label form-label--required">Wunschzeit</label>
+                  <input type="time" id="time" name="time" class="form-input" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="notes" class="form-label">Nachricht / Wünsche</label>
+                <textarea id="notes" name="notes" class="form-textarea" placeholder="Besondere Wünsche, Allergien, etc."></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--lg form-submit">Termin anfragen</button>
+              <div class="form-message form-message--success" id="formSuccess" role="status" aria-live="polite">Danke! Wir melden uns kurzfristig zur Bestätigung.</div>
+              <div class="form-message form-message--error" id="formError" role="alert" aria-live="assertive">Etwas ging schief. Bitte versuche es erneut oder rufe uns an.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo" aria-label="Barbershop Kempten — Startseite">
+            BARBER<span>SHOP</span>
+          </a>
+          <p class="footer__description">Premium Barbershop in Kempten seit 2015. Meisterhaftes Handwerk, ehrliche Beratung, entspannte Atmosphäre.</p>
+          <div class="footer__social" role="list" aria-label="Social Media">
+            <a href="https://instagram.com" class="footer__social-link" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="https://facebook.com" class="footer__social-link" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://maps.google.com" class="footer__social-link" target="_blank" rel="noopener" aria-label="Google Maps"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></a>
+          </div>
+        </div>
+        <nav class="footer__nav" aria-label="Navigation">
+          <h4 class="footer__title">Navigation</h4>
+          <ul class="footer__links">
+            <li><a href="#services" class="footer__link">Leistungen & Preise</a></li>
+            <li><a href="#about" class="footer__link">Über uns</a></li>
+            <li><a href="#gallery" class="footer__link">Galerie</a></li>
+            <li><a href="#testimonials" class="footer__link">Bewertungen</a></li>
+            <li><a href="#contact" class="footer__link">Kontakt & Buchung</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__nav" aria-label="Services">
+          <h4 class="footer__title">Services</h4>
+          <ul class="footer__links">
+            <li><a href="#services" class="footer__link">Classic Cut</a></li>
+            <li><a href="#services" class="footer__link">Beard Trim</a></li>
+            <li><a href="#services" class="footer__link">Hot Towel Shave</a></li>
+            <li><a href="#services" class="footer__link">Skin Fade</a></li>
+            <li><a href="#services" class="footer__link">Cut & Beard Combo</a></li>
+          </ul>
+        </nav>
+        <address class="footer__contact" aria-label="Kontaktdaten">
+          <h4 class="footer__title">Kontakt</h4>
+          <div class="footer__contact-item">
+            <svg class="footer__contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>[ADRESSE], 87435 Kempten</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg class="footer__contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:[TELEFON]">[TELEFON]</a>
+          </div>
+          <div class="footer__contact-item">
+            <svg class="footer__contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span>Mo–Fr 9–19 • Sa 9–16</span>
+          </div>
+        </address>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2025 Barbershop Kempten. Alle Rechte vorbehalten.</p>
+        <nav class="footer__legal" aria-label="Rechtliches">
+          <a href="impressum.html" class="footer__legal-link">Impressum</a>
+          <a href="datenschutz.html" class="footer__legal-link">Datenschutz</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Nach oben scrollen" hidden>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
